@@ -333,5 +333,35 @@
       "Link": "https://docs.google.com/presentation/d/1znb3pcf2JhjdrSh6-At4MWUD5c1NXx90fJB2Gjdumos/edit?usp=sharing",
       "notice": ""
   }
+  ],
+  "OutsideLink":[
+    {
+      "id":1,
+      "title": "OP View",
+      "intro": "聲量分析工具",
+      "Link": "https://insight.opview.com.tw/OpView/Main/Welcome",
+      "notice": ""
+  },
+  {
+      "id":2,
+      "title": "Keypo",
+      "intro": "聲量分析工具",
+      "Link": "https://insight.keypo.ai/",
+      "notice": ""
+  },
+  {
+      "id":3,
+      "title": "GEO",
+      "intro": "GEO分析",
+      "Link": "https://brand-echo-writer.lovable.app/",
+      "notice": ""
+  },
+  {
+      "id":4,
+      "title": "Threads海巡系統",
+      "intro": "監控系統",
+      "Link": "https://tw.threadslytics.com/threads/keyword/dashboard",
+      "notice": ""
+  }
   ]
 }
