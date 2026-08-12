@@ -1,33 +1,337 @@
 {
-  "users": [
+  "Execution": [
     {
-      "email": "fang1111@gmail.com",
-      "password": "$2a$10$dBAEI.xUlHp5QvphEDCOIelmcXPfy1Ahd8OYPF9kWw.9L2lr7jUD6",
-      "nickName": "無鱗",
-      "id": 1
+      "id": 1,
+      "title": "專案總表",
+      "intro": "進案請填寫",
+      "Link": "https://docs.google.com/spreadsheets/d/16Z07RLlt6ilsWaI10rPWrp16V8yRhE27gmRCbbLEeMA/edit?usp=sharing",
+      "notice": ""
     },
     {
-      "email": "fang121@gmail.com",
-      "password": "$2a$10$36CHhxAB8vX1vJ7Y0SfGWupAtzqGDvqOPX0F3whe0gExxuKanIVla",
-      "nickName": "無鱗",
-      "id": 2
+      "id": 2,
+      "title": "文章總表",
+      "intro": "執行使用/企劃確認",
+      "Link": "https://docs.google.com/spreadsheets/d/1H5mw3CcYis24OZpcGnQydXV7vU96EpHCuicqNpIYgJo/edit?usp=sharing",
+      "notice": ""
+    },
+    {
+      "id":3 ,
+      "title": "文章截圖",
+      "intro": "每七日更新一次",
+      "Link": "https://drive.google.com/drive/folders/14uf6M3dlPltDqAUf4Rs9ztZha_Kn_K4p?usp=share_link",
+      "notice": ""
+    },
+    {
+      "id": 4,
+      "title": "文章上榜紀錄",
+      "intro": "企劃結案可用",
+      "Link": "https://drive.google.com/drive/folders/1K8YJvAlXcp0rBwN3KyfNfAiEKke-lIpr",
+      "notice": ""
+    },
+    {
+      "id": 5,
+      "title": "工作流程",
+      "intro": "其他組別也可多多了解",
+      "Link": "https://docs.google.com/document/d/1IYNZZITjWysrLhQQaaw-1hLn8qOOiIeISyGdEz5VWWM/edit?tab=t.0",
+      "notice": ""
+    },
+    {
+      "id": 6,
+      "title": "工作日誌",
+      "intro": "執行組",
+      "Link": "https://docs.google.com/spreadsheets/d/19MGGvFAdO5KWbz1yt-bZLTFLOVPXnCDl7fXg-GOov7s/edit?usp=sharing",
+      "notice": ""
+    },
+    {
+      "id": 7,
+      "title": "監控執行表",
+      "intro": "AI監控",
+      "Link": "https://docs.google.com/spreadsheets/d/1xoYkNS8k06PHbjpAiigvpZEPbVL__t2N9jV924TSJg4/edit?usp=sharing",
+      "notice": ""
+    },
+    {
+      "id": 8,
+      "title": "帳號表",
+      "intro": "論壇、臉書",
+      "Link": "https://docs.google.com/spreadsheets/d/1nfd2DlBBq24RW5xME4WzCj24BkL9uTJbDlHXVRuEwdY/edit?usp=sharing",
+      "notice": ""
     }
   ],
-  "posts": [
+  "Marketing":[
     {
-      "id": 1
-    },
+      "id":1,
+      "title": "專案總表",
+      "intro": "進案請填寫",
+      "Link": "https://docs.google.com/spreadsheets/d/16Z07RLlt6ilsWaI10rPWrp16V8yRhE27gmRCbbLEeMA/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":2,
+      "title": "文章總表",
+      "intro": "執行使用/企劃確認",
+      "Link": "https://docs.google.com/spreadsheets/d/1H5mw3CcYis24OZpcGnQydXV7vU96EpHCuicqNpIYgJo/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":3,
+      "title": "外部寫手",
+      "intro": "Zoe讚",
+      "Link": "https://docs.google.com/spreadsheets/d/16Aup5Wa1RPON0YfwJ6QKhtjHR_rjZJ-4Xapbhnh7XAQ/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":4,
+      "title": "工作日誌",
+      "intro": "企劃",
+      "Link": "https://docs.google.com/spreadsheets/d/1tOhXQ25TR8XlIhEPB0Sf1pKH6ZaJ0H3RWZECd9SnzaQ/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":5,
+      "title": "Threads海巡關鍵字表",
+      "intro": "購買海巡方案需用到",
+      "Link": "https://docs.google.com/spreadsheets/d/176dN4u6TOTuzMw7ACinv9Q-YnlcMfAGLVTV29z9KnNM/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":6,
+      "title": "社團清單",
+      "intro": "撰寫論壇渠道時可用",
+      "Link": "https://docs.google.com/spreadsheets/d/1044y-avgwL3lZeV9Q9hlqCvN7JU8XlmxcCKKQnOYEWQ/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":7,
+      "title": "notebooklm 改版教學簡報",
+      "intro": "續提時可用",
+      "Link": "https://docs.google.com/presentation/d/10hSloMZyJkpzLif7CCpUwyAaA47_X1a7rpNFb48uNPU/edit?slide=id.p#slide=id.p",
+      "notice": ""
+  },
+  {
+      "id":8,
+      "title": "社群論壇平台數據介紹",
+      "intro": "提案時可用",
+      "Link": "https://docs.google.com/presentation/d/101ycUkvCHmsrWSciM9PNYsCPcmA04zzbE6_HkGziweY/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":9,
+      "title": "Threads台灣用戶分析",
+      "intro": "提案時可用",
+      "Link": "https://docs.google.com/presentation/d/1fH0DjEF0qYK25udnVcuz2kkNwEcmIpWKIUEkl_2pidE/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":10,
+      "title": "體驗活動素材使用暨肖像授權同意書",
+      "intro": "請建副本",
+      "Link": "https://docs.google.com/document/d/1GJi4tnZ005jeGhA2-gl2wbh8Z8N74ExLEqimb3jXfug/edit?usp=sharing",
+      "notice": ""
+  }
+  ],
+  "Sales_Data":[
     {
-      "id": 2
-    },
+      "id":1,
+      "title": "工作日誌",
+      "intro": "業務組",
+      "Link": "https://docs.google.com/spreadsheets/d/1ZoZ1Ld932S9o5dIhx2h99A9xOJ4gdJrrDNrW_m5-HN8/edit?gid=883990736#gid=883990736",
+      "notice": ""
+  },
+  {
+      "id":2,
+      "title": "報價單歸檔",
+      "intro": "業務組",
+      "Link": "https://docs.google.com/spreadsheets/d/1Mv2XV5hjoSoHNrRfsjCdPLkQjX3F-Ger8nHu71rc818/edit?gid=2104500311#gid=2104500311",
+      "notice": ""
+  },
+  {
+      "id":3,
+      "title": "工作日誌",
+      "intro": "網紅組",
+      "Link": "https://docs.google.com/spreadsheets/d/1jje2wGdXe6PRruqEnHmkYMZ7gq-fFBpkr6SQ7Lylaks/edit?gid=1703908428#gid=1703908428",
+      "notice": ""
+  },
+  {
+      "id":4,
+      "title": "討債表",
+      "intro": "血債血還！",
+      "Link": "https://docs.google.com/spreadsheets/d/1JMIC4lqgOVxUaq0gCwPFBv5kUlQL9Nc1iWdoqJTSqzA/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":5,
+      "title": "口碑新版",
+      "intro": "Sales Kit",
+      "Link": "https://docs.google.com/presentation/d/114LRV1zDR7z98StchFMdVr29ZkPjJOB4sO4GPRXLzzU/edit?slide=id.g25f4763b403_0_1017#slide=id.g25f4763b403_0_1017",
+      "notice": ""
+  },
+  {
+      "id":6,
+      "title": "團購主/KOL",
+      "intro": "Sales Kit",
+      "Link": "https://docs.google.com/presentation/d/111sxnEiauEZy5PuVKhBXHhytF4hYP7fQ4ULfMzMCji0/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":7,
+      "title": "GEO",
+      "intro": "Sales Kit",
+      "Link": "https://docs.google.com/presentation/d/1Q6EYXjgbowUKAjRUmKI-8FZEAVeUb6iH3i9ThZAXhnA/edit?slide=id.p14#slide=id.p14",
+      "notice": ""
+  },
+  {
+      "id":8,
+      "title": "Threads海巡",
+      "intro": "方案",
+      "Link": "https://docs.google.com/presentation/d/1nub9ybYlOSIG-mC6BmGT7N5AA0MJnw-_-sf_PL9LaVc/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":9,
+      "title": "Threads引爆",
+      "intro": "方案",
+      "Link": "https://docs.google.com/presentation/d/1wusx_9hMc98a4WSolJmtkdQNYjALi_cidT-pqv660s4/edit?slide=id.g2f3eaa4a9d1_0_0#slide=id.g2f3eaa4a9d1_0_0",
+      "notice": ""
+  },
+  {
+      "id":10,
+      "title": "媒體聯播",
+      "intro": "方案",
+      "Link": "https://docs.google.com/presentation/d/1y0VP0_1Sw66UtWeV8eXQMxplKyqAH001J0Fb4emabCE/edit?slide=id.g35fd89081d7_1_63#slide=id.g35fd89081d7_1_63",
+      "notice": ""
+  },
+  {
+      "id":11,
+      "title": "品牌炎上對應方針",
+      "intro": "方案",
+      "Link": "https://docs.google.com/presentation/d/1MBg1tG-r6e56EhghsDfQWTO9_kwwCdmnnvKL0FOjWeE/edit?slide=id.g35ac0e26841_0_0#slide=id.g35ac0e26841_0_0",
+      "notice": ""
+  },
+  {
+      "id":12,
+      "title": "小紅書KOL",
+      "intro": "方案",
+      "Link": "https://docs.google.com/presentation/d/1a-H1ZsE-JJtRIVead4Rozge1TynQxCYY6UROnnW0nyE/edit?slide=id.g3861b25f25e_0_0#slide=id.g3861b25f25e_0_0",
+      "notice": ""
+  }
+
+  ],
+  "Sales_Price":[
     {
-      "content": "今天吃好料",
-      "id": 3
-    },
+      "id":1,
+      "title": "內部報價參考",
+      "intro": "切勿對外釋出!",
+      "Link": "https://docs.google.com/spreadsheets/d/1UcqPonMciZffbuNcd2fEiYzbx5fRe86SkdCT2--GW5U/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":2,
+      "title": "直客",
+      "intro": "報價",
+      "Link": "https://docs.google.com/spreadsheets/d/1b9E8BO4ClrHWffdq46cuWqdEWwYt1jfmHIOJkLWQT68/edit?gid=0#gid=0",
+      "notice": ""
+  },
+  {
+      "id":3,
+      "title": "代理商JS/愛卡拉/AM等等",
+      "intro": "報價",
+      "Link": "https://docs.google.com/spreadsheets/d/1c8egn4IpXfpT6IPcFcIkptpjHPYdTBZSXdNQlAGpJvw/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":4,
+      "title": "肖準",
+      "intro": "報價",
+      "Link": "https://docs.google.com/spreadsheets/d/1enIl2F47SK2-7rs1AqCu70SA5wypKWALAFJNXntmoD4/edit?pli=1&gid=0#gid=0",
+      "notice": ""
+  },
+  {
+      "id":5,
+      "title": "股感",
+      "intro": "報價",
+      "Link": "https://docs.google.com/spreadsheets/d/1AzW7xZYYoACabXtATY4iMD14y-DGVV1FZLLkWvTTJdw/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":6,
+      "title": "生洋報價",
+      "intro": "報價",
+      "Link": "https://docs.google.com/spreadsheets/d/1rOLQJkkuI8vk1oUdmQdXD9hdMuxsmsNUkTMxbGtb07I/edit?gid=64045539#gid=64045539",
+      "notice": ""
+  }
+  ],
+  "Finance":[
     {
-      "content": "今天吃好料",
-      "userId": 1,
-      "id": 4
-    }
+      "id":1,
+      "title": "發票/報價單",
+      "intro": "財務匯入",
+      "Link": "https://drive.google.com/drive/folders/1wCNHYJfaXA9IgFddsMrHUQfr245dshi1",
+      "notice": ""
+  },
+  {
+      "id":2,
+      "title": "加班表",
+      "intro": "企劃/執行/業務請填寫",
+      "Link": "https://docs.google.com/spreadsheets/d/1EmJzfNsDx2Oym8b_k-ESi0G_vl30LW85pyD1Kiw5ouc/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":3,
+      "title": "LINEGO及順豐登記表",
+      "intro": "企劃/執行/業務請填寫",
+      "Link": "https://docs.google.com/spreadsheets/d/1fl1YqWrZXCZ7McjRcimLuff6twEF-NJXGnVnCiqSMtU/edit?gid=0#gid=0",
+      "notice": ""
+  },
+  {
+      "id":4,
+      "title": "三節禮盒名單",
+      "intro": "三節記得確認！！",
+      "Link": "https://docs.google.com/spreadsheets/d/1N3oMS4qr3w5e43_ylPRMc5JusIRGpJR07reNnhIIyps/edit?usp=sharing",
+      "notice": ""
+  }
+  ],
+  "Newmember":[
+    {
+      "id":1,
+      "title": "員工清冊",
+      "intro": "入職請填寫",
+      "Link": "https://forms.gle/y3uztSnxB4HnvzvD8",
+      "notice": ""
+  },
+  {
+      "id":2,
+      "title": "保密合約",
+      "intro": "入職請填寫",
+      "Link": "https://drive.google.com/file/d/1ZyL8heE8qgTCxAzg6i8Ad7e1aBcMvGUa/view?usp=sharing",
+      "notice": "簽後Mail到下面這個信箱 chloe@pm-trend.com，以及cc ADM@pm-trend.com"
+  },
+  {
+      "id":3,
+      "title": "員工介紹",
+      "intro": "幫助你快速認識新朋友！",
+      "Link": "https://docs.google.com/presentation/d/1Jf6cBOYou5n2scbRERa7Jtlp9pgZabG3n0SFsLxCwoo/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":4,
+      "title": "業務部",
+      "intro": "新人訓練手冊",
+      "Link": "https://docs.google.com/document/d/1sZnkYGVDr9hfzJRzKIB-S9L-hdtx6X40DMc6DgRm9gY/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":5,
+      "title": "企劃部",
+      "intro": "新人訓練手冊",
+      "Link": "https://docs.google.com/document/d/1HAVNn4bgYCfDIrtj7IjEfRYbY39D5F5Xcd7JgyNWBzA/edit?usp=sharing",
+      "notice": ""
+  },
+  {
+      "id":6,
+      "title": "GEO教學檔案",
+      "intro": "參考",
+      "Link": "https://docs.google.com/presentation/d/1znb3pcf2JhjdrSh6-At4MWUD5c1NXx90fJB2Gjdumos/edit?usp=sharing",
+      "notice": ""
+  }
   ]
 }
