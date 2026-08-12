@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "email": "fang1111@gmail.com",
+      "password": "$2a$10$dBAEI.xUlHp5QvphEDCOIelmcXPfy1Ahd8OYPF9kWw.9L2lr7jUD6",
+      "nickName": "無鱗",
+      "id": 1
+    },
+    {
+      "email": "fang121@gmail.com",
+      "password": "$2a$10$36CHhxAB8vX1vJ7Y0SfGWupAtzqGDvqOPX0F3whe0gExxuKanIVla",
+      "nickName": "無鱗",
+      "id": 2
+    }
+  ],
+  "posts": [
+    {
+      "id": 1
+    },
+    {
+      "id": 2
+    },
+    {
+      "content": "今天吃好料",
+      "id": 3
+    },
+    {
+      "content": "今天吃好料",
+      "userId": 1,
+      "id": 4
+    }
+  ]
+}

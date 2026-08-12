@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script src="https://unpkg.com/axios@1.6.7/dist/axios.min.js"></script>
+    <script>
+        let token="";
+        let id="";
+        function signUp(){
+            axios.post("http://localhost:3000/signup",{
+                "email":"fang121@gmail.com",
+                "password":"kk0988764362",
+                "nickName":"無鱗"
+            })
+            .then(function(res){
+                console.log(res.data)
+            }).catch(function(error){
+                console.log(error.response);
+            })
+        };
+
+        function logIn(){
+            axios.post("http://localhost:3000/login",{
+                "email":"fang121@gmail.com",
+                "password":"kk0988764362",
+                "nickName":"無鱗"
+            })
+            .then(function(res){
+                token = res.data.accessToken;
+                id= res.data.user.id;
+            }).catch(function(error){
+                console.log(error.response);
+            })
+        };
+        
+        function addPost(){
+            axios.post("http://localhost:3000/600/posts",{
+                "content":"今天吃好料",
+                "userId": id
+            },{
+                headers: {
+                Authorization: `Bearer ${token}`
+            }
+        })
+            .then(function(res){
+                console.log(res);
+            }).catch(function(error){
+                console.log(error.response);
+            })
+        };
+
+
+
+        function updatePassword(){
+            axios.patch("http://localhost:3000/600/users/2",{
+                "password":"77777"
+            },{
+                headers: {
+                Authorization: `Bearer ${token}`
+            }
+            })
+            .then(function(res){
+                console.log(res.data)
+                token = res.data.accessToken;
+            }).catch(function(error){
+                console.log(error.response);
+            })
+        };
+
+
+
+    </script>
+    
+</body>
+</html>
